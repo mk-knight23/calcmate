@@ -1,0 +1,104 @@
+# CalcMate
+
+CalcMate is a frontend-only Android-ready React Native app built with Expo. It includes a working calculator and an offline currency converter in one clean mobile interface.
+
+## Features
+
+- Standard calculator with addition, subtraction, multiplication, division, modulo, powers, decimals, negative numbers, and parentheses.
+- Safe custom expression parser. No backend and no Java/Kotlin source required.
+- Currency converter with bundled sample rates for USD, EUR, GBP, INR, AED, CAD, AUD, JPY, and SGD.
+- Mobile-first UI with large touch targets, accessible labels, and clear calculator/converter tabs.
+- GitHub-ready structure with README, test script, CI workflow, and Expo build config.
+
+## Tech Stack
+
+- React Native
+- Expo
+- TypeScript
+- Node test runner for core logic
+- EAS config for Android builds
+
+## Project Structure
+
+```text
+simple-calculator-app/
+  App.tsx
+  app.json
+  eas.json
+  package.json
+  tsconfig.json
+  README.md
+  .github/workflows/ci.yml
+  __tests__/
+    calculator.test.mjs
+  src/
+    components/
+      CalculatorScreen.tsx
+      CurrencyConverterScreen.tsx
+      SegmentedControl.tsx
+    data/
+      currencies.ts
+    lib/
+      calculator.ts
+    theme/
+      colors.ts
+```
+
+## Run Locally
+
+```bash
+npm install
+npm start
+```
+
+Then open the app in Expo Go, an Android emulator, or a connected Android device.
+
+## Quality Checks
+
+```bash
+npm run typecheck
+npm test
+```
+
+## Android Build Path
+
+For a local Android preview:
+
+```bash
+npm install
+npx expo start --android
+```
+
+For a Play Store-ready Android App Bundle:
+
+```bash
+npm install -g eas-cli
+eas login
+eas build:configure
+eas build --platform android --profile production
+```
+
+The production profile in `eas.json` is configured to produce an Android App Bundle.
+
+## Play Store Deployment Checklist
+
+- Create a Google Play Console developer account.
+- Set the final Android package name in `app.json`.
+- Add app icon, adaptive icon, screenshots, privacy policy, and store listing copy.
+- Replace bundled sample currency rates with live or regularly maintained rates before serious public release.
+- Run internal testing first, then closed testing or production release.
+- Upload the `.aab` from EAS Build to Google Play Console.
+
+Official references:
+
+- [Expo Android production build](https://docs.expo.dev/tutorial/eas/android-production-build/)
+- [Expo app store submission](https://docs.expo.dev/deploy/submit-to-app-stores/)
+- [Google Play Console app setup](https://support.google.com/googleplay/android-developer/answer/9859152)
+- [Android App Bundle upload guide](https://developer.android.com/studio/publish/upload-bundle)
+
+## Next Decisions
+
+1. Should this stay Expo-only, or should we later generate native Android folders?
+2. Do you want offline sample currency rates only, or live exchange rates from an API?
+3. Which store should be first: Google Play Store, Amazon Appstore, Samsung Galaxy Store, or direct APK distribution?
+4. Should the first release be free, paid, or ad-supported?
