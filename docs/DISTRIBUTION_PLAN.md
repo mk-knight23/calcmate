@@ -18,6 +18,13 @@ Release notes:
 
 - Use `docs/RELEASE_NOTES_v1.0.0.md`
 
+Automation:
+
+```bash
+export GITHUB_TOKEN=...
+./scripts/publish_github_release.sh mkknight/calcmate
+```
+
 ## 2. Obtainium
 
 Status: ready after GitHub release.
@@ -57,6 +64,8 @@ APK release: <GitHub release URL>
 Description: Frontend-only calculator and offline currency converter built with React Native Expo.
 Anti-features: none known; no ads, tracking, or account system.
 ```
+
+Ready-to-copy templates live in `docs/SUBMISSION_TEMPLATES.md`.
 
 ## 4. F-Droid
 
