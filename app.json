@@ -17,6 +17,19 @@
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "045479bd-9449-4dab-b1c9-eac9af36ccf1"
+      }
+    },
+    "owner": "mkknight",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/045479bd-9449-4dab-b1c9-eac9af36ccf1"
+    },
+    "ios": {}
   }
 }
