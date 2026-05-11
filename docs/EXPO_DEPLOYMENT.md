@@ -7,6 +7,7 @@ This phase keeps CalcMate on Expo only. Android and iOS store builds come later.
 Use this when you want to test or share the app quickly without Play Store or App Store setup.
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm install
 npm run start:tunnel
 ```
@@ -18,6 +19,7 @@ Scan the QR code with Expo Go.
 Use this when you want a persistent Expo-hosted preview branch.
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm run expo:login
 npm run expo:init
 npm run deploy:expo
@@ -43,12 +45,14 @@ iOS store path: App Store Connect with an iOS archive.
 This machine is not logged into Expo yet. Run:
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm run expo:login
 ```
 
 After login, the publish command is:
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm run expo:init
 npm run deploy:expo
 ```

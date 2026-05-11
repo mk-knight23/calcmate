@@ -67,12 +67,14 @@ Current deployment priority: Expo first. Native Android/iOS builds are later.
 For Expo Go preview:
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm run start:tunnel
 ```
 
 For Expo-hosted preview after login:
 
 ```bash
+cd "/Users/mkazi/Documents/New project 3/simple-calculator-app"
 npm run expo:login
 npm run expo:init
 npm run deploy:expo
