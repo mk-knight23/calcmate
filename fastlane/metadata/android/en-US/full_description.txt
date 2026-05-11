@@ -1,0 +1,8 @@
+CalcMate is a simple open-source calculator and offline currency converter for Android.
+
+Features:
+- Standard calculator with decimal, negative number, parentheses, modulo, and power support.
+- Offline currency conversion with bundled sample rates.
+- No backend, tracking, ads, or account system.
+
+This first release is built with React Native and Expo.

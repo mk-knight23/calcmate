@@ -2,6 +2,10 @@
 
 CalcMate is a frontend-only Android-ready React Native app built with Expo. It includes a working calculator and an offline currency converter in one clean mobile interface.
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Features
 
 - Standard calculator with addition, subtraction, multiplication, division, modulo, powers, decimals, negative numbers, and parentheses.
@@ -117,6 +121,12 @@ Official references:
 - [Expo app store submission](https://docs.expo.dev/deploy/submit-to-app-stores/)
 - [Google Play Console app setup](https://support.google.com/googleplay/android-developer/answer/9859152)
 - [Android App Bundle upload guide](https://developer.android.com/studio/publish/upload-bundle)
+
+## Open-Source Distribution
+
+This project is prepared for GitHub Releases, Obtainium, IzzyOnDroid, F-Droid, OpenAPK, Aptoide, and Accrescent.
+
+Details: [Distribution plan](docs/DISTRIBUTION_PLAN.md).
 
 ## Next Decisions
 

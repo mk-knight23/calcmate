@@ -1,0 +1,5 @@
+Initial public preview release.
+
+- Added calculator.
+- Added offline currency converter.
+- Added open-source MIT license.
