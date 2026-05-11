@@ -62,6 +62,26 @@ npm test
 
 ## Android Build Path
 
+Current deployment priority: Expo first. Native Android/iOS builds are later.
+
+For Expo Go preview:
+
+```bash
+npm run start:tunnel
+```
+
+For Expo-hosted preview after login:
+
+```bash
+npm run expo:login
+npm run expo:init
+npm run deploy:expo
+```
+
+More detail: [Expo deployment plan](docs/EXPO_DEPLOYMENT.md).
+
+## Later Android Build Path
+
 For a local Android preview:
 
 ```bash

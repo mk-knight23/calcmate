@@ -7,10 +7,15 @@
   "main": "expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
+    "start:tunnel": "expo start --tunnel",
     "android": "expo start --android",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --test __tests__/*.test.mjs"
+    "test": "node --experimental-strip-types --test __tests__/*.test.mjs",
+    "expo:doctor": "npx expo-doctor",
+    "expo:login": "npx eas-cli login",
+    "expo:init": "npx eas-cli init",
+    "deploy:expo": "npx eas-cli update --branch preview --message \"Expo preview update\""
   },
   "dependencies": {
     "@expo/vector-icons": "15.0.3",

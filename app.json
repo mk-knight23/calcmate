@@ -15,11 +15,6 @@
     "android": {
       "package": "com.mkazi.calcmate"
     },
-    "extra": {
-      "eas": {
-        "projectId": "replace-after-eas-init"
-      }
-    },
     "plugins": [
       "expo-font"
     ]
