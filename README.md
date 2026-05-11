@@ -128,6 +128,18 @@ This project is prepared for GitHub Releases, Obtainium, IzzyOnDroid, F-Droid, O
 
 Details: [Distribution plan](docs/DISTRIBUTION_PLAN.md).
 
+Public release:
+
+- [GitHub repository](https://github.com/mk-knight23/calcmate)
+- [CalcMate v1.0.0 APK release](https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0)
+
+Install with Obtainium:
+
+1. Install Obtainium on Android.
+2. Add `https://github.com/mk-knight23/calcmate`.
+3. Select GitHub Releases as the source.
+4. Install the latest APK asset.
+
 ## Next Decisions
 
 1. Should this stay Expo-only, or should we later generate native Android folders?

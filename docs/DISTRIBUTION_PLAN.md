@@ -4,11 +4,11 @@ This project is ready for public open-source distribution once a GitHub remote e
 
 ## 1. GitHub Releases
 
-Status: ready locally, blocked on GitHub authentication/repository creation.
+Status: live.
 
 Target:
 
-- Public repository: `mkknight/calcmate` or `musharrafkazi/calcmate`
+- Public repository: `https://github.com/mk-knight23/calcmate`
 - Tag: `v1.0.0`
 - Release title: `CalcMate v1.0.0`
 - APK asset: `releases/android-apk/CalcMate-preview-v1.0.0-c439c23c.apk`
@@ -22,7 +22,7 @@ Automation:
 
 ```bash
 export GITHUB_TOKEN=...
-./scripts/publish_github_release.sh mkknight/calcmate
+./scripts/publish_github_release.sh mk-knight23/calcmate
 ```
 
 ## 2. Obtainium
@@ -59,8 +59,8 @@ Submission summary:
 App name: CalcMate
 Package: com.mkazi.calcmate
 License: MIT
-Source: <GitHub repo URL>
-APK release: <GitHub release URL>
+Source: https://github.com/mk-knight23/calcmate
+APK release: https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0
 Description: Frontend-only calculator and offline currency converter built with React Native Expo.
 Anti-features: none known; no ads, tracking, or account system.
 ```

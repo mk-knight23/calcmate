@@ -4,9 +4,13 @@ Use these after the GitHub repository and `v1.0.0` release are public.
 
 ## GitHub
 
-Repository: `<GitHub repo URL>`
+Repository: `https://github.com/mk-knight23/calcmate`
 
-Release: `<GitHub release URL>`
+Release: `https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0`
+
+APK direct download:
+
+`https://github.com/mk-knight23/calcmate/releases/download/v1.0.0/CalcMate-preview-v1.0.0-c439c23c.apk`
 
 APK: `CalcMate-preview-v1.0.0-c439c23c.apk`
 
@@ -24,8 +28,8 @@ Submit through the IzzyOnDroid issue tracker.
 App name: CalcMate
 Package name: com.mkazi.calcmate
 License: MIT
-Source code: <GitHub repo URL>
-APK release: <GitHub release URL>
+Source code: https://github.com/mk-knight23/calcmate
+APK release: https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0
 Summary: Open-source calculator and offline currency converter for Android.
 Description: CalcMate is a React Native Expo Android app with a working calculator and offline currency converter. It has no backend, ads, tracking, or account system.
 Anti-features: None known.
@@ -39,10 +43,10 @@ Use this if opening a Request For Packaging before preparing fdroiddata metadata
 Name: CalcMate
 Package: com.mkazi.calcmate
 License: MIT
-Source code: <GitHub repo URL>
-Issue tracker: <GitHub issues URL>
-Changelog: <GitHub release URL>
-APK: <GitHub release APK URL>
+Source code: https://github.com/mk-knight23/calcmate
+Issue tracker: https://github.com/mk-knight23/calcmate/issues
+Changelog: https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0
+APK: https://github.com/mk-knight23/calcmate/releases/download/v1.0.0/CalcMate-preview-v1.0.0-c439c23c.apk
 Summary: Calculator and offline currency converter.
 Description: CalcMate is a frontend-only React Native Expo app for Android. It provides basic/scientific-style expression calculation and offline currency conversion using bundled sample rates.
 ```
@@ -52,8 +56,8 @@ Description: CalcMate is a frontend-only React Native Expo app for Android. It p
 ```text
 App name: CalcMate
 License: MIT
-Source: <GitHub repo URL>
-APK: <GitHub release APK URL>
+Source: https://github.com/mk-knight23/calcmate
+APK: https://github.com/mk-knight23/calcmate/releases/download/v1.0.0/CalcMate-preview-v1.0.0-c439c23c.apk
 Package: com.mkazi.calcmate
 Category: Tools
 Tags: calculator, currency, offline, react-native, expo, open-source
@@ -80,7 +84,7 @@ Privacy: No account system, no backend, no ads, no tracking.
 App name: CalcMate
 Package: com.mkazi.calcmate
 License: MIT
-Source repository: <GitHub repo URL>
-Release APK: <GitHub release URL>
+Source repository: https://github.com/mk-knight23/calcmate
+Release APK: https://github.com/mk-knight23/calcmate/releases/tag/v1.0.0
 Security/privacy notes: No network backend, no tracking, no ads, no account system.
 ```
