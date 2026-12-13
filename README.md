@@ -1,3 +1,5 @@
+![calcmate — project banner](assets/banner.svg)
+
 # CalcMate
 
 CalcMate is a frontend-only Android-ready React Native app built with Expo. It includes a working calculator and an offline currency converter in one clean mobile interface.
